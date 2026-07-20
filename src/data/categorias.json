@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "nombre": "Electronicos",
+        "descripcion": "Productos electronicos tecnologicos para el hogar",
+        "estado": "ACTIVO"
+    }
+]
